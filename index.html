@@ -1,0 +1,293 @@
+TEST123<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OMG Capital | Private Lending in West Tennessee</title>
+<meta name="description" content="OMG Capital offers private lenders and self-directed IRA investors real-estate-secured loans on rental properties in Dyersburg, Trenton and Dyer, Tennessee.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #0f2341;
+    --navy-2: #172f55;
+    --navy-3: #22406f;
+    --gold: #c9a24a;
+    --gold-light: #e3c77f;
+    --cream: #f7f4ec;
+    --text: #1f2937;
+    --muted: #5b6577;
+    --white: #ffffff;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Inter', Arial, sans-serif; color: var(--text); background: var(--white); line-height: 1.6; }
+  h1, h2, h3 { font-family: 'Playfair Display', Georgia, serif; line-height: 1.2; }
+  a { color: inherit; }
+  .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+
+  /* Nav */
+  header { background: var(--navy); position: sticky; top: 0; z-index: 10; border-bottom: 1px solid rgba(201,162,74,.3); }
+  .nav { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+  .logo { font-family: 'Playfair Display', serif; font-size: 1.5rem; color: var(--white); text-decoration: none; font-weight: 700; letter-spacing: .5px; }
+  .logo span { color: var(--gold); }
+  .nav ul { list-style: none; display: flex; gap: 26px; }
+  .nav ul a { color: #d8deea; text-decoration: none; font-size: .92rem; font-weight: 500; }
+  .nav ul a:hover { color: var(--gold-light); }
+  .nav .btn-sm { background: var(--gold); color: var(--navy); padding: 9px 18px; border-radius: 4px; text-decoration: none; font-weight: 600; font-size: .9rem; }
+  @media (max-width: 860px) { .nav ul { display: none; } }
+
+  /* Buttons */
+  .btn { display: inline-block; padding: 14px 30px; border-radius: 4px; font-weight: 600; text-decoration: none; transition: .2s; }
+  .btn-gold { background: var(--gold); color: var(--navy); }
+  .btn-gold:hover { background: var(--gold-light); }
+  .btn-outline { border: 1.5px solid var(--gold); color: var(--gold-light); margin-left: 12px; }
+  .btn-outline:hover { background: rgba(201,162,74,.12); }
+
+  /* Hero */
+  .hero { background: linear-gradient(135deg, var(--navy) 0%, var(--navy-3) 100%); color: var(--white); padding: 110px 0 100px; }
+  .eyebrow { color: var(--gold); text-transform: uppercase; letter-spacing: 3px; font-size: .8rem; font-weight: 600; margin-bottom: 18px; }
+  .hero h1 { font-size: clamp(2.2rem, 5vw, 3.5rem); max-width: 760px; margin-bottom: 22px; }
+  .hero p.lead { font-size: 1.15rem; color: #cfd7e6; max-width: 640px; margin-bottom: 36px; }
+  .hero-stats { display: flex; flex-wrap: wrap; gap: 40px; margin-top: 60px; padding-top: 34px; border-top: 1px solid rgba(201,162,74,.3); }
+  .hero-stats div strong { display: block; font-family: 'Playfair Display', serif; font-size: 2rem; color: var(--gold); }
+  .hero-stats div span { font-size: .88rem; color: #aab5c9; }
+  @media (max-width: 520px) { .btn-outline { margin: 12px 0 0; } }
+
+  /* Sections */
+  section { padding: 90px 0; }
+  .section-head { text-align: center; max-width: 680px; margin: 0 auto 54px; }
+  .section-head h2 { font-size: clamp(1.8rem, 4vw, 2.5rem); color: var(--navy); margin-bottom: 14px; }
+  .section-head p { color: var(--muted); }
+  .rule { width: 60px; height: 3px; background: var(--gold); margin: 0 auto 18px; }
+  .alt { background: var(--cream); }
+
+  /* Terms */
+  .terms-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 22px; }
+  .term { background: var(--white); border: 1px solid #e6e1d4; border-top: 4px solid var(--gold); border-radius: 6px; padding: 32px 26px; text-align: center; }
+  .term .num { font-family: 'Playfair Display', serif; font-size: 2.6rem; color: var(--navy); font-weight: 700; }
+  .term h3 { font-family: 'Inter', sans-serif; font-size: 1rem; color: var(--navy); margin: 6px 0 10px; }
+  .term p { color: var(--muted); font-size: .93rem; }
+  .terms-note { text-align: center; color: var(--muted); font-size: .85rem; margin-top: 28px; }
+
+  /* Steps */
+  .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 28px; counter-reset: step; }
+  .step { position: relative; padding: 30px 24px; background: var(--white); border-radius: 6px; box-shadow: 0 2px 14px rgba(15,35,65,.07); }
+  .step::before { counter-increment: step; content: counter(step); display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 50%; background: var(--navy); color: var(--gold); font-family: 'Playfair Display', serif; font-weight: 700; font-size: 1.2rem; margin-bottom: 18px; }
+  .step h3 { font-size: 1.2rem; color: var(--navy); margin-bottom: 8px; }
+  .step p { color: var(--muted); font-size: .94rem; }
+
+  /* IRA */
+  .ira { background: var(--navy); color: var(--white); }
+  .ira .section-head h2 { color: var(--white); }
+  .ira .section-head p { color: #cfd7e6; }
+  .ira-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
+  .ira-grid p { color: #cfd7e6; margin-bottom: 16px; }
+  .ira-list { list-style: none; }
+  .ira-list li { padding: 14px 0 14px 34px; border-bottom: 1px solid rgba(255,255,255,.1); position: relative; color: #e4e9f2; }
+  .ira-list li::before { content: "\2713"; position: absolute; left: 0; color: var(--gold); font-weight: 700; }
+  .ira .note { font-size: .85rem; color: #9fabc2; }
+  @media (max-width: 760px) { .ira-grid { grid-template-columns: 1fr; } }
+
+  /* About */
+  .about-grid { display: grid; grid-template-columns: 1fr 1.4fr; gap: 50px; align-items: center; }
+  .about-card { background: var(--navy); color: var(--white); padding: 40px 32px; border-radius: 6px; border-left: 5px solid var(--gold); }
+  .about-card h3 { font-size: 1.6rem; margin-bottom: 4px; }
+  .about-card .role { color: var(--gold); font-size: .9rem; margin-bottom: 24px; }
+  .about-card ul { list-style: none; }
+  .about-card li { padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,.1); font-size: .95rem; color: #d8deea; }
+  .about-text h2 { color: var(--navy); font-size: 2.2rem; margin-bottom: 18px; }
+  .about-text p { color: var(--muted); margin-bottom: 16px; }
+  @media (max-width: 760px) { .about-grid { grid-template-columns: 1fr; } }
+
+  /* Contact */
+  .contact-grid { display: grid; grid-template-columns: 1fr 1.4fr; gap: 50px; }
+  .contact-info h3 { color: var(--navy); font-size: 1.5rem; margin-bottom: 14px; }
+  .contact-info p { color: var(--muted); margin-bottom: 26px; }
+  .contact-item { margin-bottom: 20px; }
+  .contact-item span { display: block; font-size: .78rem; text-transform: uppercase; letter-spacing: 2px; color: var(--gold); font-weight: 600; }
+  .contact-item a { color: var(--navy); font-weight: 600; font-size: 1.1rem; text-decoration: none; }
+  form { background: var(--white); padding: 34px; border-radius: 6px; box-shadow: 0 2px 18px rgba(15,35,65,.08); }
+  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  label { display: block; font-size: .85rem; font-weight: 600; color: var(--navy); margin-bottom: 6px; }
+  input, select, textarea { width: 100%; padding: 12px 14px; border: 1px solid #d5d9e0; border-radius: 4px; font: inherit; font-size: .95rem; margin-bottom: 18px; background: #fff; }
+  input:focus, select:focus, textarea:focus { outline: none; border-color: var(--gold); box-shadow: 0 0 0 3px rgba(201,162,74,.2); }
+  textarea { min-height: 110px; resize: vertical; }
+  form button { width: 100%; border: none; cursor: pointer; font-size: 1rem; }
+  .form-msg { margin-top: 14px; font-size: .92rem; text-align: center; }
+  @media (max-width: 760px) { .contact-grid, .row { grid-template-columns: 1fr; gap: 0; } }
+
+  /* Footer */
+  footer { background: #0a1830; color: #9fabc2; padding: 54px 0 30px; font-size: .88rem; }
+  .foot-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 20px; padding-bottom: 26px; border-bottom: 1px solid rgba(255,255,255,.08); margin-bottom: 26px; }
+  .foot-top .logo { font-size: 1.3rem; }
+  .foot-top a { color: #cfd7e6; text-decoration: none; }
+  .disclaimer { font-size: .78rem; line-height: 1.7; color: #7e8aa1; margin-bottom: 20px; }
+  .disclaimer strong { color: #aab5c9; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a href="#top" class="logo">OMG <span>Capital</span></a>
+    <ul>
+      <li><a href="#terms">Loan Terms</a></li>
+      <li><a href="#how">How It Works</a></li>
+      <li><a href="#ira">IRA Investing</a></li>
+      <li><a href="#about">About</a></li>
+    </ul>
+    <a href="#contact" class="btn-sm">Contact Us</a>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="container">
+    <p class="eyebrow">Private Real Estate Lending &middot; West Tennessee</p>
+    <h1>Earn fixed returns secured by West Tennessee real estate.</h1>
+    <p class="lead">OMG Capital partners with private lenders and self-directed IRA investors to fund rental properties in Dyersburg, Trenton and Dyer, with every loan secured by a first-position lien on the property.</p>
+    <a href="#contact" class="btn btn-gold">Become a Lender</a>
+    <a href="#terms" class="btn btn-outline">View Loan Terms</a>
+    <div class="hero-stats">
+      <div><strong>12%</strong><span>Annual interest</span></div>
+      <div><strong>2 Points</strong><span>Paid to lender</span></div>
+      <div><strong>12 Months</strong><span>Loan term</span></div>
+      <div><strong>1st Lien</strong><span>Real estate security</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="terms">
+  <div class="container">
+    <div class="section-head">
+      <div class="rule"></div>
+      <h2>Loan Terms</h2>
+      <p>Simple, written terms. Each loan is tied to a specific property you can see before you lend.</p>
+    </div>
+    <div class="terms-grid">
+      <div class="term"><div class="num">12%</div><h3>Annual Interest</h3><p>Fixed interest rate on the principal for the life of the loan.</p></div>
+      <div class="term"><div class="num">2</div><h3>Origination Points</h3><p>2% of the loan amount paid to the lender at funding.</p></div>
+      <div class="term"><div class="num">12</div><h3>Month Term</h3><p>A defined 12-month term with principal returned at maturity.</p></div>
+      <div class="term"><div class="num">1st</div><h3>Position Lien</h3><p>Secured by a recorded first-position deed of trust on the property.</p></div>
+    </div>
+    <p class="terms-note">Terms are subject to a signed promissory note and deed of trust for each loan. Payment schedule is set in the loan documents.</p>
+  </div>
+</section>
+
+<section id="how">
+  <div class="container">
+    <div class="section-head">
+      <div class="rule"></div>
+      <h2>How It Works</h2>
+      <p>A straightforward process from first call to repayment.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><h3>Connect</h3><p>Reach out by phone or the form below. We talk through your goals, timeline and how much you would like to lend.</p></div>
+      <div class="step"><h3>Review the Property</h3><p>We share the property address, purchase or rehab plan, and the numbers behind the deal so you can decide with full information.</p></div>
+      <div class="step"><h3>Close and Record</h3><p>You sign a promissory note, and a first-position deed of trust is recorded naming you or your IRA as lender.</p></div>
+      <div class="step"><h3>Earn and Get Repaid</h3><p>Interest is paid per your note, and your principal is returned at the end of the 12-month term.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="ira" id="ira">
+  <div class="container">
+    <div class="section-head">
+      <div class="rule"></div>
+      <h2>Lend from Your Self-Directed IRA</h2>
+      <p>Put retirement savings to work in real-estate-secured loans instead of the stock market alone.</p>
+    </div>
+    <div class="ira-grid">
+      <div>
+        <p>A self-directed IRA (traditional, Roth, or Solo 401(k)) can act as the lender on a real estate loan. Your custodian funds the loan, the IRA is named on the note and deed of trust, and interest is paid back into your account.</p>
+        <p>Depending on your account type, interest earned can grow tax-deferred or tax-free. OMG Capital works directly with your custodian on the paperwork.</p>
+        <p class="note">IRA rules prohibit lending to yourself or certain family members. Please consult your custodian and tax advisor before investing.</p>
+      </div>
+      <ul class="ira-list">
+        <li>Open or use an existing self-directed IRA with a custodian</li>
+        <li>Review the property and loan terms with us</li>
+        <li>Send a direction-of-investment form to your custodian</li>
+        <li>Custodian funds the loan and holds the recorded lien documents</li>
+        <li>Interest and principal are paid directly back to your IRA</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="container about-grid">
+    <div class="about-card">
+      <h3>Gary Reel</h3>
+      <p class="role">Owner, OMG Capital</p>
+      <ul>
+        <li>13 rental units owned and operated</li>
+        <li>Dyersburg, Trenton and Dyer, TN</li>
+        <li>Focused on West Tennessee housing</li>
+      </ul>
+    </div>
+    <div class="about-text">
+      <h2>About OMG Capital</h2>
+      <p>OMG Capital is a West Tennessee real estate company owned by Gary Reel. Gary owns and manages 13 rental units across Dyersburg, Trenton and Dyer, providing quality housing in the communities he knows best.</p>
+      <p>Private lenders help OMG Capital acquire and improve more properties. In return, lenders earn a fixed return secured by real estate, with a direct line to the owner and clear documentation on every loan.</p>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="contact">
+  <div class="container contact-grid">
+    <div class="contact-info">
+      <h3>Let's Talk</h3>
+      <p>Interested in lending, either personally or through your IRA? Reach out and Gary will get back to you directly.</p>
+      <div class="contact-item"><span>Phone</span><a href="tel:+16155195080">(615) 519-5080</a></div>
+      <div class="contact-item"><span>Email</span><a href="mailto:garyomgcapital@gmail.com">garyomgcapital@gmail.com</a></div>
+    </div>
+    <form id="lender-form" action="https://formspree.io/f/xnpvqwqj" method="POST">
+      <div class="row">
+        <div><label for="name">Full Name</label><input id="name" name="name" type="text" required></div>
+        <div><label for="phone">Phone</label><input id="phone" name="phone" type="tel"></div>
+      </div>
+      <label for="email">Email</label>
+      <input id="email" name="email" type="email" required>
+      <label for="interest">I'm interested in</label>
+      <select id="interest" name="interest" required>
+        <option value="" disabled selected>Select one</option>
+        <option value="Private Lending">Private Lending</option>
+        <option value="IRA Lending">IRA Lending (Self-Directed IRA)</option>
+      </select>
+      <label for="message">Message</label>
+      <textarea id="message" name="message" placeholder="Approximate amount, timeline, or any questions"></textarea>
+      <input type="hidden" name="_subject" value="New lender inquiry - omgcapitaltn.com">
+      <button type="submit" class="btn btn-gold">Send Inquiry</button>
+      <p class="form-msg" id="form-msg" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="foot-top">
+      <a href="#top" class="logo">OMG <span>Capital</span></a>
+      <div><a href="tel:+16155195080">(615) 519-5080</a> &nbsp;|&nbsp; <a href="mailto:garyomgcapital@gmail.com">garyomgcapital@gmail.com</a></div>
+    </div>
+    <p class="disclaimer"><strong>Investment Risk Disclaimer:</strong> This website is for informational purposes only and is not an offer to sell, or a solicitation of an offer to buy, any security. Any offering will be made only through definitive loan documents and only where permitted by law. Private real estate loans are illiquid and involve risk, including the possible loss of principal. Returns are not guaranteed, and past performance does not indicate future results. Real estate values can decline, and a first-position lien does not ensure full recovery in the event of default. OMG Capital is not a registered investment adviser, broker-dealer, or bank, and nothing on this site is investment, tax, or legal advice. Investments are not FDIC insured. Prospective lenders should consult their own financial, tax, and legal advisors before investing. Self-directed IRA investments are subject to IRS rules, including prohibited transaction rules.</p>
+    <p>&copy; <span id="yr"></span> OMG Capital. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  const form = document.getElementById('lender-form');
+  const msg = document.getElementById('form-msg');
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    msg.textContent = 'Sending...';
+    try {
+      const res = await fetch(form.action, { method: 'POST', body: new FormData(form), headers: { 'Accept': 'application/json' } });
+      if (res.ok) { form.reset(); msg.style.color = '#1f7a3a'; msg.textContent = 'Thank you. Gary will be in touch soon.'; }
+      else { msg.style.color = '#b42318'; msg.textContent = 'Something went wrong. Please call or email instead.'; }
+    } catch (err) { msg.style.color = '#b42318'; msg.textContent = 'Something went wrong. Please call or email instead.'; }
+  });
+</script>
+</body>
+</html>
