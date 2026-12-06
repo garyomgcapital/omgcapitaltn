@@ -29,9 +29,11 @@
 
   /* Nav */
   header { background: var(--navy); position: sticky; top: 0; z-index: 10; border-bottom: 1px solid rgba(255,255,255,.2); }
-  .nav { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+  .nav { display: flex; align-items: center; justify-content: space-between; height: 80px; }
   .logo { font-family: 'Playfair Display', serif; font-size: 1.5rem; color: var(--white); text-decoration: none; font-weight: 700; letter-spacing: .5px; }
   .logo span { color: #cfe3d6; }
+  .logo svg { display: block; height: 50px; width: auto; color: #ffffff; }
+  .foot-top .logo svg { height: 44px; }
   .nav ul { list-style: none; display: flex; gap: 26px; }
   .nav ul a { color: #dde9e1; text-decoration: none; font-size: .92rem; font-weight: 500; }
   .nav ul a:hover { color: #ffffff; }
@@ -134,7 +136,7 @@
 
 <header>
   <div class="container nav">
-    <a href="#top" class="logo">OMG <span>Capital</span></a>
+    <a href="#top" class="logo" aria-label="OMG Capital home"><svg viewBox="0 0 330 96" role="img" aria-label="OMG Capital"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="miter" stroke-linecap="square">  <path d="M92 44 V32 L49 3 L6 32 V45"/>  <path d="M6 72 V88 H104"/></g><text x="14" y="70" fill="currentColor" font-family="'Playfair Display', Georgia, serif" font-size="33" letter-spacing="3">OMG CAPITAL</text><text x="112" y="92" fill="currentColor" font-family="Inter, Arial, sans-serif" font-size="12.5" letter-spacing="3.2">PRIVATE LENDING</text></svg></a>
     <ul>
       <li><a href="#terms">Loan Terms</a></li>
       <li><a href="#how">How It Works</a></li>
@@ -270,7 +272,7 @@
 <footer>
   <div class="container">
     <div class="foot-top">
-      <a href="#top" class="logo">OMG <span>Capital</span></a>
+      <a href="#top" class="logo" aria-label="OMG Capital home"><svg viewBox="0 0 330 96" role="img" aria-label="OMG Capital"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="miter" stroke-linecap="square">  <path d="M92 44 V32 L49 3 L6 32 V45"/>  <path d="M6 72 V88 H104"/></g><text x="14" y="70" fill="currentColor" font-family="'Playfair Display', Georgia, serif" font-size="33" letter-spacing="3">OMG CAPITAL</text><text x="112" y="92" fill="currentColor" font-family="Inter, Arial, sans-serif" font-size="12.5" letter-spacing="3.2">PRIVATE LENDING</text></svg></a>
       <div><a href="tel:+16155195080">(615) 519-5080</a> &nbsp;|&nbsp; <a href="mailto:garyomgcapital@gmail.com">garyomgcapital@gmail.com</a></div>
     </div>
     <p class="disclaimer"><strong>Investment Risk Disclaimer:</strong> This website is for informational purposes only and is not an offer to sell, or a solicitation of an offer to buy, any security. Any offering will be made only through definitive loan documents and only where permitted by law. Private real estate loans are illiquid and involve risk, including the possible loss of principal. Returns are not guaranteed, and past performance does not indicate future results. Real estate values can decline, and a first-position lien does not ensure full recovery in the event of default. OMG Capital is not a registered investment adviser, broker-dealer, or bank, and nothing on this site is investment, tax, or legal advice. Investments are not FDIC insured. Prospective lenders should consult their own financial, tax, and legal advisors before investing. Self-directed IRA investments are subject to IRS rules, including prohibited transaction rules.</p>
