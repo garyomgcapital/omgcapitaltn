@@ -5,9 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>OMG Capital | Real Estate Investment in West Tennessee</title>
 <meta name="description" content="OMG Capital partners with private lenders and self-directed IRA investors to fund rental properties in Dyersburg, Trenton and Dyer, Tennessee.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&family=Instrument+Sans:wght@400;500;600&family=Fraunces:opsz,wght@9..144,600&family=Archivo:wght@600&display=swap" rel="stylesheet">
 <style>
   :root {
     --forest: #163d2c;
@@ -33,8 +34,11 @@
   /* Header */
   .site-header { background: var(--pine); color: var(--white); }
   .site-header .wrap { display: flex; align-items: center; justify-content: space-between; height: 88px; gap: 24px; }
-  .logo { color: var(--white); text-decoration: none; display: block; font-family: var(--serif); font-size: 1.75rem; letter-spacing: 0.01em; line-height: 1.1; }
-  .logo span { display: block; font-family: var(--sans); font-size: 12.5px; letter-spacing: 0.04em; color: #b7cbbf; margin-top: 6px; }
+  .logo { color: var(--white); text-decoration: none; display: flex; align-items: center; gap: 14px; }
+  .logo .badge { width: 50px; height: 50px; flex: none; }
+  .logo .lw { display: flex; flex-direction: column; }
+  .logo .ln { font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 1.7rem; line-height: 1; letter-spacing: 0.005em; }
+  .logo .lt { font-family: 'Archivo', Arial, sans-serif; font-weight: 600; font-size: 9.5px; letter-spacing: 0.27em; margin-top: 7px; color: var(--white); }
   .site-nav { display: flex; align-items: center; gap: 32px; }
   .site-nav a { color: #d6e1db; text-decoration: none; font-size: 15px; }
   .site-nav a:hover { color: var(--white); }
@@ -138,7 +142,9 @@
   @media (max-width: 560px) {
     body { font-size: 16px; }
     .site-header .wrap { height: 76px; }
-    .logo { font-size: 1.5rem; }
+    .logo .badge { width: 42px; height: 42px; }
+    .logo .ln { font-size: 1.4rem; }
+    .logo .lt { font-size: 8px; }
     .steps, .row { grid-template-columns: 1fr; }
     .sheet-inner { padding: 24px 20px 20px; }
     form { padding: 24px; }
@@ -150,7 +156,7 @@
 
 <header class="site-header">
   <div class="wrap">
-    <a href="#top" class="logo">OMG Capital</a>
+    <a href="#top" class="logo" aria-label="OMG Capital home"><svg class="badge" viewBox="0 0 68 68" aria-hidden="true"><circle cx="34" cy="34" r="34" fill="currentColor"/><circle cx="34" cy="34" r="29.2" fill="none" stroke="#0e2a1e" stroke-width="1.7"/><path d="M40.1 11L40.6 17.5L46.9 19.4L40.8 21.8L41 28.4L36.8 23.4L30.6 25.6L34.1 20L30 14.8L36.4 16.4ZM50.8 50.8L44.9 47.9L40.1 52.5L41 46L35.2 42.9L41.7 41.7L42.9 35.2L46 41L52.5 40.1L47.9 44.9ZM11 40.1L16.4 36.4L14.8 30L20 34.1L25.6 30.6L23.4 36.8L28.4 41L21.8 40.8L19.4 46.9L17.5 40.6Z" fill="#0e2a1e"/></svg><span class="lw"><span class="ln">OMG Capital</span><span class="lt">REAL ESTATE INVESTMENTS</span></span></a>
     <nav class="site-nav" aria-label="Main">
       <a href="#terms">Loan Terms</a>
       <a href="#how">How It Works</a>
@@ -277,7 +283,7 @@
 <footer>
   <div class="wrap">
     <div class="foot-top">
-      <a href="#top" class="logo">OMG Capital<span>Real Estate Investments</span></a>
+      <a href="#top" class="logo" aria-label="OMG Capital home"><svg class="badge" viewBox="0 0 68 68" aria-hidden="true"><circle cx="34" cy="34" r="34" fill="currentColor"/><circle cx="34" cy="34" r="29.2" fill="none" stroke="#0e2a1e" stroke-width="1.7"/><path d="M40.1 11L40.6 17.5L46.9 19.4L40.8 21.8L41 28.4L36.8 23.4L30.6 25.6L34.1 20L30 14.8L36.4 16.4ZM50.8 50.8L44.9 47.9L40.1 52.5L41 46L35.2 42.9L41.7 41.7L42.9 35.2L46 41L52.5 40.1L47.9 44.9ZM11 40.1L16.4 36.4L14.8 30L20 34.1L25.6 30.6L23.4 36.8L28.4 41L21.8 40.8L19.4 46.9L17.5 40.6Z" fill="#0e2a1e"/></svg><span class="lw"><span class="ln">OMG Capital</span><span class="lt">REAL ESTATE INVESTMENTS</span></span></a>
       <div><a href="tel:+16155195080">(615) 519-5080</a> &nbsp;|&nbsp; <a href="mailto:garyomgcapital@gmail.com">garyomgcapital@gmail.com</a></div>
     </div>
     <p class="disclaimer"><strong>Investment Risk Disclaimer:</strong> This website is for informational purposes only and is not an offer to sell, or a solicitation of an offer to buy, any security. Any offering will be made only through definitive loan documents and only where permitted by law. Private real estate loans are illiquid and involve risk, including the possible loss of principal. Returns are not guaranteed, and past performance does not indicate future results. Real estate values can decline, and a first-position lien does not ensure full recovery in the event of default. OMG Capital is not a registered investment adviser, broker-dealer, or bank, and nothing on this site is investment, tax, or legal advice. Investments are not FDIC insured. Prospective lenders should consult their own financial, tax, and legal advisors before investing. Self-directed IRA investments are subject to IRS rules, including prohibited transaction rules.</p>
