@@ -85,15 +85,16 @@
   .steps h3 { font-size: 1.3rem; margin-bottom: 10px; }
   .steps p { color: var(--muted); font-size: 15.5px; }
 
-  /* IRA */
-  .ira .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; }
-  .ira h2 { font-size: clamp(2rem, 3.6vw, 2.9rem); margin-bottom: 20px; }
-  .ira .intro { font-size: 1.1rem; color: var(--ink); margin-bottom: 22px; }
-  .ira .body p { color: var(--muted); margin-bottom: 16px; }
-  .ira .note { font-size: 14.5px; border-left: 2px solid var(--forest); padding-left: 16px; margin-top: 26px; }
-  .ira-steps { list-style: none; counter-reset: ira; border-top: 1px solid var(--forest); align-self: start; margin-top: 8px; }
-  .ira-steps li { counter-increment: ira; display: grid; grid-template-columns: 44px 1fr; padding: 18px 0; border-bottom: 1px solid var(--line); }
-  .ira-steps li::before { content: counter(ira); font-family: var(--serif); color: var(--forest); font-size: 1.2rem; line-height: 1.4; }
+  /* Ways to invest */
+  .invest-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: start; }
+  .way { border-top: 1px solid var(--forest); padding-top: 28px; }
+  .way h3 { font-size: 1.65rem; margin-bottom: 14px; }
+  .way .intro { font-size: 1.08rem; color: var(--ink); margin-bottom: 16px; }
+  .way p { color: var(--muted); margin-bottom: 16px; }
+  .way .note { font-size: 14.5px; border-left: 2px solid var(--forest); padding-left: 16px; margin-top: 24px; }
+  .ira-steps { list-style: none; counter-reset: ira; margin-top: 24px; border-top: 1px solid var(--line); }
+  .ira-steps li { counter-increment: ira; display: grid; grid-template-columns: 36px 1fr; padding: 14px 0; border-bottom: 1px solid var(--line); font-size: 15.5px; }
+  .ira-steps li::before { content: counter(ira); font-family: var(--serif); color: var(--forest); font-size: 1.15rem; line-height: 1.4; font-variant-numeric: lining-nums; }
 
   /* About */
   .about { border-top: 1px solid var(--line); }
@@ -133,7 +134,7 @@
   .disclaimer strong { color: #e4ece7; font-weight: 600; }
 
   @media (max-width: 900px) {
-    .hero .wrap, .section-head, .ira .wrap, .contact .wrap { grid-template-columns: 1fr; gap: 44px; }
+    .hero .wrap, .section-head, .invest-grid, .contact .wrap { grid-template-columns: 1fr; gap: 44px; }
     .hero { padding: 44px 0 52px; }
     .section { padding: 56px 0; }
     .section-head { margin-bottom: 40px; }
@@ -164,7 +165,7 @@
       <a href="#terms">Loan Terms</a>
       <a href="#about">About Us</a>
       <a href="#how">How It Works</a>
-      <a href="#ira">IRA Investing</a>
+      <a href="#invest">Investing</a>
       <a href="#contact" class="nav-cta">Contact Us</a>
     </nav>
   </div>
@@ -224,22 +225,40 @@
   </div>
 </section>
 
-<section class="section ira" id="ira">
+<section class="section invest" id="invest">
   <div class="wrap">
-    <div class="body">
-      <h2>Lend from Your Self-Directed IRA</h2>
-      <p class="intro">Put retirement savings to work in real-estate-secured loans instead of the stock market alone.</p>
-      <p>A self-directed IRA (traditional, Roth, or Solo 401(k)) can act as the lender on a real estate loan. Your custodian funds the loan, the IRA is named on the note and deed of trust, and interest is paid back into your account.</p>
-      <p>Depending on your account type, interest earned can grow tax-deferred or tax-free. OMG Capital works directly with your custodian on the paperwork.</p>
-      <p class="note">IRA rules prohibit lending to yourself or certain family members. Please consult your custodian and tax advisor before investing.</p>
+    <div class="section-head">
+      <h2>Ways to Invest</h2>
+      <p>Lend personally or through your retirement account. The terms and the first-position security are the same either way.</p>
     </div>
-    <ol class="ira-steps">
-      <li>Open or use an existing self-directed IRA with a custodian</li>
-      <li>Review the property and loan terms with us</li>
-      <li>Send a direction-of-investment form to your custodian</li>
-      <li>Custodian funds the loan and holds the recorded lien documents</li>
-      <li>Interest and principal are paid directly back to your IRA</li>
-    </ol>
+    <div class="invest-grid">
+      <div class="way">
+        <h3>Private Lending</h3>
+        <p class="intro">Lend directly from your personal savings, trust or business funds.</p>
+        <p>You are named as the lender on the promissory note and on the recorded first-position deed of trust for the property. It is a simple way to earn a fixed return backed by real estate you can see, with a direct line to the owner.</p>
+        <ol class="ira-steps">
+          <li>Review the property and loan terms with us</li>
+          <li>Sign the promissory note and fund the loan</li>
+          <li>The first-position deed of trust is recorded in your name</li>
+          <li>Receive interest payments every month</li>
+          <li>Your principal is returned at the end of the 12-month term</li>
+        </ol>
+      </div>
+      <div class="way">
+        <h3>Self-Directed IRA</h3>
+        <p class="intro">Put retirement savings to work in real-estate-secured loans instead of the stock market alone.</p>
+        <p>A self-directed IRA (traditional, Roth, or Solo 401(k)) can act as the lender on a real estate loan. Your custodian funds the loan, the IRA is named on the note and deed of trust, and interest is paid back into your account.</p>
+        <p>Depending on your account type, interest earned can grow tax-deferred or tax-free. OMG Capital works directly with your custodian on the paperwork.</p>
+        <ol class="ira-steps">
+          <li>Open or use an existing self-directed IRA with a custodian</li>
+          <li>Review the property and loan terms with us</li>
+          <li>Send a direction-of-investment form to your custodian</li>
+          <li>Custodian funds the loan and holds the recorded lien documents</li>
+          <li>Interest and principal are paid directly back to your IRA</li>
+        </ol>
+        <p class="note">IRA rules prohibit lending to yourself or certain family members. Please consult your custodian and tax advisor before investing.</p>
+      </div>
+    </div>
   </div>
 </section>
 
